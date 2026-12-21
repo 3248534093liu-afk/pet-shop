@@ -1,0 +1,44 @@
+{
+  "id": "example-golden",
+  "name": "小伙伴",
+  "fur": "#F2D5A4",
+  "stripe": "#867367",
+  "ginger": "#EBA460",
+  "pawColor": "#F2D5A4",
+  "tip": "#FFF2CA",
+  "bib": "#FFF9EF",
+  "nose": "#312729",
+  "iris": "#68452E",
+  "ear": "#DCAF73",
+  "bands": false,
+  "blaze": false,
+  "moustache": false,
+  "tabby": false,
+  "rim": true,
+  "floppy": false,
+  "marks": [
+    [
+      "#EAC690",
+      -77,
+      -74,
+      24,
+      20
+    ],
+    [
+      "#EAC690",
+      59,
+      -74,
+      24,
+      20
+    ]
+  ],
+  "model": "golden",
+  "inner": "#DFAC73",
+  "snout": "#FFEBCA",
+  "whiskers": false,
+  "socks": false,
+  "tongue": false,
+  "lightEyes": false,
+  "lightMouth": false,
+  "pads": "#FF939A"
+}

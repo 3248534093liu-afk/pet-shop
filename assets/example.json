@@ -1,0 +1,6 @@
+{
+"id":"demo-cat01","name":"胖胖",
+"fur":"#F1BB85","stripe":"#CC7E3E","ginger":"#E79C53","pawColor":"#FFFFFF","tip":"#FFFFFF","bib":"#FFFFFF","nose":"#FA8072","iris":"#A0974C","ear":"#A26437",
+"bands":true,"blaze":true,"moustache":true,"tabby":true,"rim":false,"floppy":false,
+"marks":[]
+}

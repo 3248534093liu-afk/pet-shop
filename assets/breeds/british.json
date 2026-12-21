@@ -1,0 +1,44 @@
+{
+  "id": "example-british",
+  "name": "小伙伴",
+  "fur": "#898996",
+  "stripe": "#867367",
+  "ginger": "#EBA460",
+  "pawColor": "#898996",
+  "tip": "#898996",
+  "bib": "#FFF9EF",
+  "nose": "#433947",
+  "iris": "#E9A747",
+  "ear": "#898996",
+  "bands": false,
+  "blaze": false,
+  "moustache": false,
+  "tabby": false,
+  "rim": true,
+  "floppy": false,
+  "marks": [
+    [
+      "#A7A6B0",
+      -33,
+      -35,
+      32,
+      19
+    ],
+    [
+      "#A7A6B0",
+      13,
+      -35,
+      32,
+      19
+    ]
+  ],
+  "model": "british",
+  "inner": "#C0A4AB",
+  "snout": "#898996",
+  "whiskers": true,
+  "socks": false,
+  "tongue": false,
+  "lightEyes": false,
+  "lightMouth": false,
+  "pads": "#976F76"
+}

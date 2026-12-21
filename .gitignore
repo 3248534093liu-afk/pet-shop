@@ -1,0 +1,12 @@
+work/
+outputs/
+orders/
+*.exe
+*.zip
+*.jpg
+*.jpeg
+*.png
+*.webp
+.env*
+order.json
+__pycache__/
