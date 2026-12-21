@@ -10,15 +10,29 @@
 
 第一只桌宠叫**胖胖**。它的白鼻梁、嘴边一高一低的两块橘斑和一双白手套，都是从照片里挑出来的特征。给自己的宠物做桌宠时，也可以从这几个最容易认出来的细节开始。
 
-## 选一个接近的轮廓
+## 从真实照片到桌宠
 
-下面的图片都由程序实际渲染。点击造型名称即可查看对应配置。选好轮廓后，还能单独调整眼睛、耳朵、面部斑纹、爪尖和尾巴。
+左边是参考照片，右边是程序实际渲染的桌宠。点击照片可查看高清原图和作者信息，点击品种名可打开对应的造型配置。
 
-| [布偶](assets/breeds/ragdoll.json) | [折耳](assets/breeds/fold.json) | [英短](assets/breeds/british.json) | [暹罗](assets/breeds/siamese.json) |
-| :---: | :---: | :---: | :---: |
-| ![蓝眼长毛布偶](docs/images/ragdoll.png) | ![粉鼻白色折耳猫](docs/images/fold.png) | ![铜眼蓝灰英短](docs/images/british.png) | ![蓝眼深色面罩暹罗](docs/images/siamese.png) |
-| **[柯基](assets/breeds/corgi.json)** | **[柴犬](assets/breeds/shiba.json)** | **[金毛](assets/breeds/golden.json)** | **[玩具贵宾](assets/breeds/poodle.json)** |
-| ![大立耳柯基](docs/images/corgi.png) | ![浅色眉斑卷尾黑柴](docs/images/shiba.png) | ![长垂耳金毛](docs/images/golden.png) | ![深灰卷毛贵宾](docs/images/poodle.png) |
+### 猫咪
+
+| 参考照片 | 桌宠效果 |
+| :---: | :---: |
+| <a href="https://commons.wikimedia.org/wiki/File%3ARagdoll_Cat_Face.jpg"><img src="docs/photos/ragdoll.png" height="175" alt="布偶猫参考照片"></a><br>摄影 · BigBlobfish | <img src="docs/images/ragdoll.png" width="320" alt="布偶猫桌宠"><br>**[布偶猫](assets/breeds/ragdoll.json)** · 蓝眼睛、浅灰耳尖和蓬松的脸颊 |
+| <a href="https://commons.wikimedia.org/wiki/File%3AScottishfold-white-yuki.jpg"><img src="docs/photos/fold.png" height="175" alt="苏格兰折耳猫参考照片"></a><br>摄影 · Hiroaki Kikuchi | <img src="docs/images/fold.png" width="320" alt="苏格兰折耳猫桌宠"><br>**[苏格兰折耳猫](assets/breeds/fold.json)** · 向前折的小耳朵、白毛和粉鼻子 |
+| <a href="https://commons.wikimedia.org/wiki/File%3AGrey_cat_looking_up_at_camera.jpg"><img src="docs/photos/british.png" height="175" alt="英国短毛猫参考照片"></a><br>摄影 · Aleenamustlive | <img src="docs/images/british.png" width="320" alt="英国短毛猫桌宠"><br>**[英国短毛猫](assets/breeds/british.json)** · 圆脸、蓝灰短毛和铜色眼睛 |
+| <a href="https://commons.wikimedia.org/wiki/File%3ASiamese_cat_HD.jpg"><img src="docs/photos/siamese.png" height="175" alt="暹罗猫参考照片"></a><br>摄影 · Aquinassixthway | <img src="docs/images/siamese.png" width="320" alt="暹罗猫桌宠"><br>**[暹罗猫](assets/breeds/siamese.json)** · 亮蓝眼睛、深色面罩和深色爪子 |
+
+### 狗狗
+
+| 参考照片 | 桌宠效果 |
+| :---: | :---: |
+| <a href="https://commons.wikimedia.org/wiki/File%3AWelsh_corgi_Pembroke.jpg"><img src="docs/photos/corgi.png" height="175" alt="柯基参考照片"></a><br>摄影 · Juliettequoiquilarrive | <img src="docs/images/corgi.png" width="320" alt="柯基桌宠"><br>**[柯基](assets/breeds/corgi.json)** · 宽大的立耳、白鼻线和白袜子 |
+| <a href="https://commons.wikimedia.org/wiki/File%3A%E6%97%A5%E6%9C%AC%E9%BB%91%E6%9F%B4%E7%8A%AC.jpg"><img src="docs/photos/shiba.png" height="175" alt="黑柴参考照片"></a><br>摄影 · Mike0147 | <img src="docs/images/shiba.png" width="320" alt="黑柴桌宠"><br>**[黑柴](assets/breeds/shiba.json)** · 两点浅眉、黑额头和白脸颊 |
+| <a href="https://commons.wikimedia.org/wiki/File%3AGolden_Retriever_adult.jpg"><img src="docs/photos/golden.png" height="175" alt="金毛参考照片"></a><br>摄影 · Johan Spaedtke | <img src="docs/images/golden.png" width="320" alt="金毛桌宠"><br>**[金毛](assets/breeds/golden.json)** · 奶油色长毛和深一度的垂耳 |
+| <a href="https://commons.wikimedia.org/wiki/File%3APoodle_toy.png"><img src="docs/photos/poodle.png" height="175" alt="玩具贵宾参考照片"></a><br>摄影 · AnGomPe | <img src="docs/images/poodle.png" width="320" alt="玩具贵宾桌宠"><br>**[玩具贵宾](assets/breeds/poodle.json)** · 深灰卷毛、蓬松耳朵和浅色嘴边毛 |
+
+以上 8 张照片来自 Wikimedia Commons，均以 [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) 发布。照片中看不到的尾巴和肉垫按模板补全，制作时可以根据全身照调整。
 
 还可以从[胖胖的经典造型](assets/example.json)或[黑猫、奶牛猫、三花猫的花纹示例](assets/patterns)开始。完整参数和改稿流程见 [SKILL.md](SKILL.md)。
 
